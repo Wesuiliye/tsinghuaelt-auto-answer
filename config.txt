@@ -1,0 +1,15 @@
+# 自动答题配置文件
+# 请将下面的xxx替换为你自己的
+
+# Cookie（从浏览器复制）
+cookie: xxx
+
+# serverTime（从 localStorage 的 tsinghuayingyu-front.currUser 获取）
+# JSON.parse(localStorage.getItem('tsinghuayingyu-front.currUser')).serverTime
+serverTime: xxxx
+
+# userId（数字）
+userId: xxx
+
+# schoolI 不重要
+schoolId: 1
