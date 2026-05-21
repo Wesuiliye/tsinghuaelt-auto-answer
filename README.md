@@ -51,7 +51,7 @@ schoolId: 1
 3. 刷新页面，点击任意请求
 4. 在 Request Headers 中找到 `Cookie:` 字段，复制其值
 
-![image-20260521215137622](.\images\获取cookie.png)
+![获取 Cookie](./images/获取cookie.png)
 
 ### 获取 serverTime
 
@@ -68,7 +68,7 @@ JSON.parse(localStorage.getItem('tsinghuayingyu-front.currUser')).serverTime
 
 格式为 `YYYYMMDDHHmmss`，serverTime 有效期内可重复使用，过期后需要重新获取。
 
-![image-20260521215110760](.\images\获取servertime.png)
+![获取 serverTime](./images/获取servertime.png)
 
 ### 获取 userId
 
